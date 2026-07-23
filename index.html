@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Currículo - Valeria Salazar Mora</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 20px;">
+ 
+  <!-- NAVEGACIÓN SUPERIOR PARA MOVERSE ENTRE PÁGINAS/SECCIONES -->
+  <nav id="inicio">
+    <h2>Mi Currículo</h2>
+    <a href="#inicio">Inicio</a> |
+    <a href="#info-personal">Información Personal</a> |
+    <a href="#temas-interes">Temas de Interés</a> |
+    <a href="#resumen">Resumen</a>
+  </nav>
+  <hr>
+ 
+  <!-- SECCIÓN BIENVENIDA -->
+  <section>
+    <h1>Bienvenido a mi Curriculum</h1>
+    <h3>Desarrolladora de Páginas Web en formación</h3>
+    <p>Apasionada por la tecnología y el desarrollo web. Conoce más sobre mi educación, experiencia y conocimientos.</p>
+    <a href="#info-personal">Saber más</a>
+    
+    <!-- ESPACIO FOTO DE BANNER (OPCIONAL) -->
+    <div style="margin-top: 15px;">
+      <img src="D:\Imagenes\Multimedia.jpg" alt="Foto de Portada" style="max-width: 100%; height: auto;">
+    </div>
+  </section>
+  <hr>
+ 
+  <!-- 1. INFORMACIÓN PERSONAL -->
+  <section id="info-personal">
+    <h2>Información Personal</h2>
+    
+    <!-- CONTENEDOR PARA TU FOTO DE PERFIL (CSS APLICADO PARA QUE NO SALGA GIGANTE) -->
+    <div>
+      <!-- REEMPLAZA "tu-foto.jpg" POR LA RUTA DE TU FOTO -->
+      <img src="tu-foto.jpg" alt="Valeria Salazar Mora" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 1px solid #ccc;">
+    </div>
+ 
+    <p><strong>Nombre:</strong> Valeria Salazar Mora</p>
+    <p><strong>Correo:</strong> valsalazar0911@gmail.com</p>
+    <p><strong>Teléfono:</strong> +506 6221 9474</p>
+    <p><strong>Ubicación:</strong> Sarchí, Alajuela, Costa Rica</p>
+    <p><strong>Fecha de nacimiento:</strong> 11 de Septiembre de 2003</p>
+    <p><em>Estudiante de Programación de Aplicaciones Web en el INA. Me considero una persona responsable y con ganas de seguir aprendiendo.</em></p>
+  </section>
+  <hr>
+ 
+  <!-- 2. PREPARACIÓN ACADÉMICA -->
+  <section>
+    <h2>Preparación Académica</h2>
+    <p><strong>Instituto Nacional de Aprendizaje (INA)</strong></p>
+    <p>Programación de Aplicaciones Web</p>
+  </section>
+  <hr>
+ 
+  <!-- 3. EXPERIENCIA LABORAL -->
+  <section>
+    <h2>Experiencia laboral</h2>
+    <ul>
+      <li>Puesto / Proyecto 1</li>
+      <li>Puesto / Proyecto 2</li>
+    </ul>
+  </section>
+  <hr>
+ 
+  <!-- 4. TEMAS DE INTERÉS (VIDEO) -->
+  <section id="temas-interes">
+    <h2>Temas de Interés</h2>
+    <p>Video de presentación:</p>
+    
+    <!-- ESPACIO PARA PONER TU VIDEO (CON CSS PARA LIMITAR SU ANCHO) -->
+    <div style="max-width: 480px;">
+      <video controls style="width: 100%; height: auto;">
+        <source src="D:\Imagenes\Everything about Web Design in 3 minutes..mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+  </section>
+  <hr>
+ 
+  <!-- 5. CARTA DE PRESENTACIÓN / RECOMENDACIÓN -->
+  <section>
+    <h2>Carta de recomendación / Presentación</h2>
+    
+    <!-- APARTADO CON CSS MÍNIMO QUE SIMULA EL VISOR DEL DOCUMENTO DEL WIREFRAME -->
+    <div style="border: 2px solid #333; width: 300px; padding: 15px; background-color: #f9f9f9;">
+      <div style="border: 1px solid #aaa; background: #fff; padding: 10px; height: 120px;">
+        <!-- Líneas que simulan el texto del documento -->
+        <div style="background: #888; height: 4px; margin-bottom: 8px; width: 80%;"></div>
+        <div style="background: #888; height: 4px; margin-bottom: 8px; width: 100%;"></div>
+        <div style="background: #888; height: 4px; margin-bottom: 8px; width: 90%;"></div>
+        <div style="background: #888; height: 4px; margin-bottom: 8px; width: 95%;"></div>
+        <div style="background: #888; height: 4px; margin-bottom: 8px; width: 60%;"></div>
+      </div>
+      
+      <!-- Barra inferior del visor -->
+      <div style="margin-top: 8px; display: flex; justify-content: space-between; font-size: 12px;">
+        <span>Página 1 de 1</span>
+        <span><a href="#">Descargar PDF</a></span>
+      </div>
+    </div>
+  </section>
+  <hr>
+ 
+  <!-- 6. RESUMEN -->
+  <section id="resumen">
+    <h2>Resumen</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Temas de interés</th>
+          <th>Habilidades</th>
+          <th>Conocimientos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Desarrollo Web</td>
+          <td>Resolución de problemas</td>
+          <td>HTML, CSS Y JavaScript</td>
+        </tr>
+        <tr>
+          <td>Inteligencia Artificial</td>
+          <td>Aprendizaje Continuo</td>
+          <td>Git y GitHub</td>
+        </tr>
+        <tr>
+          <td>Ciberseguridad</td>
+          <td></td>
+          <td>Bases de datos</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <hr>
+ 
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    &copy;2026 Mi Currículo. Todos los derechos reservados
+  </footer>
+ 
+</body>
+</html>
